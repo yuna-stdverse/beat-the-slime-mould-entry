@@ -1,0 +1,111 @@
+{
+ "score": 71.8,
+ "beaten": 5,
+ "cities": [
+  {
+   "city": "berlin",
+   "name": "Berlin",
+   "score": 47.0,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 433.3,
+     "people_near": 0.7503,
+     "mean_detour": 1.4095,
+     "cut_off_share": 0.0316
+    },
+    "real": {
+     "length_km": 922.2,
+     "people_near": 0.642,
+     "mean_detour": 1.551,
+     "cut_off_share": 0.058
+    }
+   }
+  },
+  {
+   "city": "madrid",
+   "name": "Madrid",
+   "score": 64.5,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 458.1,
+     "people_near": 0.751,
+     "mean_detour": 1.4041,
+     "cut_off_share": 0.0303
+    },
+    "real": {
+     "length_km": 710.4,
+     "people_near": 0.734,
+     "mean_detour": 1.454,
+     "cut_off_share": 0.128
+    }
+   }
+  },
+  {
+   "city": "seoul",
+   "name": "Seoul",
+   "score": 58.3,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 641.4,
+     "people_near": 0.7502,
+     "mean_detour": 1.4175,
+     "cut_off_share": 0.0293
+    },
+    "real": {
+     "length_km": 1100.8,
+     "people_near": 0.725,
+     "mean_detour": 1.431,
+     "cut_off_share": 0.05
+    }
+   }
+  },
+  {
+   "city": "vienna",
+   "name": "Vienna",
+   "score": 71.3,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 433.8,
+     "people_near": 0.7501,
+     "mean_detour": 1.3961,
+     "cut_off_share": 0.0274
+    },
+    "real": {
+     "length_km": 608.6,
+     "people_near": 0.68,
+     "mean_detour": 1.604,
+     "cut_off_share": 0.28
+    }
+   }
+  },
+  {
+   "city": "warsaw",
+   "name": "Warsaw",
+   "score": 117.8,
+   "beaten": true,
+   "why": "",
+   "rows": {
+    "grown": {
+     "length_km": 495.9,
+     "people_near": 0.7502,
+     "mean_detour": 1.3787,
+     "cut_off_share": 0.017
+    },
+    "real": {
+     "length_km": 421.1,
+     "people_near": 0.509,
+     "mean_detour": 1.588,
+     "cut_off_share": 0.386
+    }
+   }
+  }
+ ]
+}
